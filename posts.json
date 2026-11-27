@@ -1,5 +1,15 @@
 [
   {
+    "title": "86B Neurons, 100T Synapses and 20 Watts",
+    "link": "https://saikumarchintada.medium.com/from-counting-neurons-to-rethinking-culture-fcc19ed8b4c8",
+    "date": "2026-11-27T11:36:41.000Z"
+  },
+  {
+    "title": "Claude Artifacts",
+    "link": "https://saikumarchintada.medium.com/claude-artifacts-947abc3bca8a",
+    "date": "2026-11-27T10:28:50.000Z"
+  },
+  {
     "title": "in between Vibes & Micromanagement",
     "link": "https://saikumarchintada.medium.com/vibes-micromanagement-44dbcf96ed65",
     "date": "2026-11-14T03:30:07.000Z"
@@ -38,15 +48,5 @@
     "title": "Strategies for setting up K8S cluster on Local Machine",
     "link": "https://saikumarchintada.medium.com/strategies-for-setting-up-k8s-cluster-on-local-machine-f365f86778fa",
     "date": "2022-05-03T20:06:53.000Z"
-  },
-  {
-    "title": "Colima — Docker & K8S for local development",
-    "link": "https://saikumarchintada.medium.com/colima-docker-k8s-for-local-development-a67c93b5fc0e",
-    "date": "2022-04-17T15:20:13.000Z"
-  },
-  {
-    "title": "Engineering behind r/place",
-    "link": "https://saikumarchintada.medium.com/engineering-behind-r-place-a7eb53bcf5f1",
-    "date": "2022-04-10T17:47:05.000Z"
   }
 ]
